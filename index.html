@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Happy Birthday My Favourite ❤️ — A Blooming Rose</title>
+  <meta name="description" content="A romantic animated blooming red rose inscribed with I LOVE YOU in 29 verified Indian languages and regional dialects." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Noto+Naskh+Arabic:wght@500;600&family=Noto+Sans+Meetei+Mayek:wght@500;600&family=Noto+Sans+Ol+Chiki:wght@500;600&family=Noto+Serif+Bengali:wght@500;600&family=Noto+Serif+Devanagari:wght@500;600&family=Noto+Serif+Gujarati:wght@500;600&family=Noto+Serif+Gurmukhi:wght@500;600&family=Noto+Serif+Kannada:wght@500;600&family=Noto+Serif+Malayalam:wght@500;600&family=Noto+Serif+Oriya:wght@500;600&family=Noto+Serif+Tamil:wght@500;600&family=Noto+Serif+Telugu:wght@500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="scene" id="scene">
+    <!-- Ambient warm golden & blush romantic glow -->
+    <div class="ambient-glow" aria-hidden="true"></div>
+    <div class="golden-halo" aria-hidden="true"></div>
+    <div class="light-motes" id="lightMotes" aria-hidden="true"></div>
+
+    <!-- Exact background birthday message behind the flower -->
+    <h1 class="bg-message" aria-label="HAPPY BIRTHDAY MY FAVOURITE ❤️">
+      <span class="bg-line bg-line--top">HAPPY BIRTHDAY</span>
+      <span class="bg-line bg-line--bottom">MY FAVOURITE <span class="bg-heart" aria-hidden="true">❤️</span></span>
+    </h1>
+
+    <!-- Interactive realistic blooming red rose SVG -->
+    <div class="flower-stage" id="flowerStage">
+      <svg
+        id="roseSvg"
+        class="rose-svg"
+        viewBox="0 0 1000 1000"
+        role="img"
+        aria-labelledby="roseTitle roseDesc"
+      >
+        <title id="roseTitle">Blooming Red Rose with Multilingual Love Messages</title>
+        <desc id="roseDesc">
+          An animated red rosebud slowly opening over 15 seconds into a full bloom, revealing I LOVE YOU inscribed in 29 verified Indian languages and regional dialects across its petals.
+        </desc>
+        <defs id="roseDefs"></defs>
+        <g id="stemLayer"></g>
+        <g id="roseCrown" class="rose-crown"></g>
+      </svg>
+    </div>
+
+    <!-- Subtle interactive petal inspector tooltip -->
+    <aside class="petal-tooltip" id="petalTooltip" role="status" aria-live="polite" hidden>
+      <div class="tooltip-badge" id="tooltipBadge"></div>
+      <div class="tooltip-phrase" id="tooltipPhrase"></div>
+      <div class="tooltip-roman" id="tooltipRoman"></div>
+    </aside>
+
+    <!-- Minimal floating controls (unobtrusive, no clutter) -->
+    <div class="controls" aria-label="Rose controls">
+      <button type="button" class="ctrl-btn" id="replayBtn" title="Replay 15-second bloom animation">
+        <span class="ctrl-icon" aria-hidden="true">↻</span>
+        <span>Replay Bloom</span>
+      </button>
+      <button type="button" class="ctrl-btn" id="listBtn" aria-expanded="false" aria-controls="langModal">
+        <span class="ctrl-icon" aria-hidden="true">❀</span>
+        <span>29 Languages</span>
+      </button>
+    </div>
+
+    <!-- Clean modal showing all 29 verified inscriptions clearly -->
+    <section
+      class="lang-modal"
+      id="langModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="langModalTitle"
+      hidden
+    >
+      <div class="lang-modal__backdrop" id="langBackdrop"></div>
+      <div class="lang-modal__card">
+        <header class="lang-modal__header">
+          <div>
+            <h2 id="langModalTitle">“I Love You” Across India</h2>
+            <p class="lang-modal__subtitle">
+              29 verified Indian languages &amp; regional dialects in original scripts — tap any entry to highlight its petal.
+            </p>
+          </div>
+          <button type="button" class="lang-modal__close" id="closeModalBtn" aria-label="Close language list">✕</button>
+        </header>
+        <div class="lang-modal__grid" id="langGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
